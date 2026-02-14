@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bingo Drużyny Esportowej</title>
+    <link rel="icon" type="image/png" href="team_woz_skr.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="nav-content">
+        <a href="index.html" class="nav-link">Główna</a>
+        <a href="sklad.html" class="nav-link">Skład</a>
+        <a href="bingo.html" class="nav-link active">Bingo</a>
+    </div>
+</nav>
+
+    <div class="main-wrapper">
+        <header>
+            <h1>
+                Bingo 
+                <img src="team_woz.png" alt="Logo drużyny" class="header-logo">
+            </h1>
+            <p>bingo team woźnica!</p>
+        </header>
+
+        <div id="loading">Ładowanie haseł z Excela...</div>
+
+        <div id="bingo-container" class="hidden">
+            </div>
+
+        <button id="reroll-btn" onclick="generateBingo()">Losuj nową planszę</button>
+    </div>
+
+    <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
